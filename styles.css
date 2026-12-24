@@ -1,0 +1,64 @@
+
+/* Homepage */
+
+/* Body */
+body {
+    background-color: #F5F1E8;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Header */
+header {
+    background-color: #214B3B;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main heading */
+h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+}
+
+/* Section headings */
+h2 {
+    color: #214B3B;
+}
+
+h3 {
+    color: #B85C38;
+}
+
+/* Navigation */
+nav {
+    background-color: #214B3B;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Navigation hover */
+nav a:hover {
+    color: orange;
+}
+
+/* Images */
+img {
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #214B3B;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
